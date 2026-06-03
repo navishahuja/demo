@@ -1,0 +1,13 @@
+{
+  "name": "online-enrolment-mvp",
+  "version": "1.0.0",
+  "description": "Phase 1 online enrolment form MVP with invite links, mock KYC, candidate workflow, and admin review.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "migrate": "node src/migrate.js",
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
